@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Trip Blender</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>Dream Trip Blender</h1>
+    <p>One loves mountains, the other loves beaches. Blend both into one balanced trip.</p>
+  </div>
+
+  <div class="box">
+    <div class="row-2">
+      <div class="p-card p1">
+        <span class="tag t1">Traveler A</span>
+        <label>Name</label>
+        <input id="nameA" value="Aarav" />
+        <label>Terrain</label>
+        <select id="climA">
+          <option value="mountains" selected>Mountains & Cool Air</option>
+          <option value="beaches">Tropical Beaches</option>
+          <option value="temperate">Lush Hills</option>
+        </select>
+        <label>Vibe</label>
+        <select id="vibeA">
+          <option value="adventure" selected>Adventure & Trekking</option>
+          <option value="relax">Relaxation & Spa</option>
+          <option value="culture">Food & Culture</option>
+        </select>
+        <label>Budget</label>
+        <select id="budA">
+          <option value="1">Budget ($)</option>
+          <option value="2" selected>Mid-Range ($$)</option>
+          <option value="3">Luxury ($$$)</option>
+        </select>
+      </div>
+
+      <div class="p-card p2">
+        <span class="tag t2">Traveler B</span>
+        <label>Name</label>
+        <input id="nameB" value="Meera" />
+        <label>Terrain</label>
+        <select id="climB">
+          <option value="beaches" selected>Tropical Beaches</option>
+          <option value="mountains">Mountains & Cool Air</option>
+          <option value="temperate">Lush Hills</option>
+        </select>
+        <label>Vibe</label>
+        <select id="vibeB">
+          <option value="relax" selected>Relaxation & Spa</option>
+          <option value="adventure">Adventure & Trekking</option>
+          <option value="culture">Food & Culture</option>
+        </select>
+        <label>Budget</label>
+        <select id="budB">
+          <option value="1">Budget ($)</option>
+          <option value="2" selected>Mid-Range ($$)</option>
+          <option value="3">Luxury ($$$)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="bar">
+      <div class="slider-box">
+        <div class="slider-top">
+          <span id="lblA" class="c1">50% Aarav</span>
+          <span>Balance</span>
+          <span id="lblB" class="c2">50% Meera</span>
+        </div>
+        <input type="range" id="slider" min="20" max="80" value="50" oninput="updLbl()" />
+      </div>
+      <select id="days" class="days-sel">
+           <option value="2">2 Days</option>
+      
+        <option value="3">3 Days</option>
+        <option value="5" selected>5 Days</option>
+        <option value="7">7 Days</option>
+      </select>
+      <button type="button" class="btn" onclick="blend()">Blend Trip</button>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="top-bar">
+      <strong>Top Blended Destinations</strong>
+      <button type="button" onclick="toggleCurr()" id="currBtn" class="curr-btn">INR (₹)</button>
+    </div>
+
+    <div class="cards" id="cards"></div>
+
+    <div class="row-2">
+      <div class="box no-m">
+        <h3 id="itinTitle">Blended Itinerary</h3>
+        <div id="itin"></div>
+      </div>
+
+      <div class="box no-m">
+        <h3>Route Map & Cost Estimate</h3>
+        <div class="map-box" id="map"></div>
+        <div class="cost" id="cost"></div>
+      </div>
+    </div>
+  </div>
+<footer class="footer">
+    Built with ❤️ by <strong>jagrit singla and sanan jain </strong> team ExploreX
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
